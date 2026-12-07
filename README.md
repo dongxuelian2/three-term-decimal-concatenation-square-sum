@@ -1,19 +1,24 @@
+
 # Three-Term Decimal Concatenation Square-Sum Problem
+
+**This repository has been deprecated. See [here](https://github.com/ddy314/decimal-fraction-concatenation-conjecture) for more details.**
 
 This is the canonical repository for the project. It is a proof corpus, not the
 Research Agent, its runtime, or its run history.
 
 ## Problem
 
-For positive integers `a_i,b_i` with `gcd(a_i,b_i)=1`, let `concat` be ordinary
+For positive integers $a_i,b_i$ with $\gcd(a_i,b_i)=1$, let `concat` be ordinary
 decimal concatenation without leading zeroes. The question is whether
 
-\[
+$$
 \sum_{i=1}^{3}\left(\frac{a_i}{b_i}\right)^2
 =
-\left(\frac{\operatorname{concat}(a_1,a_2,a_3)}
-{\operatorname{concat}(b_1,b_2,b_3)}\right)^2
-\]
+\left(
+\frac{\operatorname{concat}(a_1,a_2,a_3)}
+{\operatorname{concat}(b_1,b_2,b_3)}
+\right)^2
+$$
 
 can hold. The global problem remains open. The theorem record is
 [`research/foundations/results/theorem-index.md`](research/foundations/results/theorem-index.md),
@@ -58,7 +63,7 @@ document; see [`NOTATION.md`](NOTATION.md) and
 
 Regenerate navigation with:
 
-```text
+```bash
 python tools/update-research-index.py
 ```
 
