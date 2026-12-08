@@ -4,19 +4,21 @@
 **直接起点：** `strict_layer_A1_exact_mantissa_defect_quotient_campaign.md`  
 **本轮最终状态：**
 
-\[
+$$
 \boxed{DD=\varnothing,\qquad A_1\text{ OPEN}.}
-\]
+$$
 
 本轮没有闭合 A1，但取得了三个实质推进，并得到一个重要的负结论：
 
 1. 同一个非零整数 \(H\) 的 leading quotient/remainder 与 tail quotient/suffix 可以完全统一成 **Double Euclidean Normal Form**；
 2. Smith bridge 对 \(H\) 的真正强制因子比 prompt 候选更强：
-   \[
-   \boxed{M_H=s\alpha\frac{\beta}{\gcd(\beta,10^{m_3})}\mid H};
-   \]
-3. 得到 Smith-reduced defect/master、完整 borrow propagation classification、resonance 的新 decimal-gap divisor，以及 \(d=0,1\) 的新 long-tail constraints；
-4. 但已有 fixed-profile infinite synchronized family 严格证明：**exact-word + Smith-GCD 全局上仍不足以替代 common-\(U\)**。因此 A1 的正确最终 theorem 必须重新接上 common integer radial gate。
+   
+$$
+\boxed{M_H=s\alpha\frac{\beta}{\gcd(\beta,10^{m_3})}\mid H};
+$$
+   
+4. 得到 Smith-reduced defect/master、完整 borrow propagation classification、resonance 的新 decimal-gap divisor，以及 \(d=0,1\) 的新 long-tail constraints；
+5. 但已有 fixed-profile infinite synchronized family 严格证明：**exact-word + Smith-GCD 全局上仍不足以替代 common-\(U\)**。因此 A1 的正确最终 theorem 必须重新接上 common integer radial gate。
 
 ---
 
