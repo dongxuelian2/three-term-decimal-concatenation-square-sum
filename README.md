@@ -1,7 +1,7 @@
 
 # Three-Term Decimal Concatenation Square-Sum Problem
 
-**This repository has been deprecated. See [here](https://github.com/ddy314/decimal-fraction-concatenation-conjecture) for more details.**
+**This repository has been deprecated and is no longer maintained. For ongoing independent research on this topic, please refer to [this repository](https://github.com/ddy314/decimal-fraction-concatenation-conjecture) instead.**
 
 This is the canonical repository for the project. It is a proof corpus, not the
 Research Agent, its runtime, or its run history.
